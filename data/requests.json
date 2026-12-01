@@ -1,0 +1,1043 @@
+{
+ "version": "0.1.0",
+ "domains": [
+  {
+   "code": "GOV",
+   "name": "Governance and ICT risk framework"
+  },
+  {
+   "code": "AST",
+   "name": "Assets and dependencies"
+  },
+  {
+   "code": "IAM",
+   "name": "Identity and access"
+  },
+  {
+   "code": "PRO",
+   "name": "Protection and prevention"
+  },
+  {
+   "code": "CHG",
+   "name": "Change, configuration and vulnerabilities"
+  },
+  {
+   "code": "MON",
+   "name": "Logging, detection and monitoring"
+  },
+  {
+   "code": "INC",
+   "name": "Incident management and reporting"
+  },
+  {
+   "code": "BCM",
+   "name": "Backup, continuity and recovery"
+  },
+  {
+   "code": "TST",
+   "name": "Resilience testing"
+  },
+  {
+   "code": "TPR",
+   "name": "ICT third-party risk"
+  },
+  {
+   "code": "PPL",
+   "name": "People and awareness"
+  },
+  {
+   "code": "DEV",
+   "name": "Secure development"
+  }
+ ],
+ "dora": {
+  "5": "Governance and organisation",
+  "6": "ICT risk management framework",
+  "7": "ICT systems, protocols and tools",
+  "8": "Identification",
+  "9": "Protection and prevention",
+  "10": "Detection",
+  "11": "Response and recovery",
+  "12": "Backup policies and recovery",
+  "13": "Learning and evolving",
+  "14": "Communication",
+  "17": "ICT incident management process",
+  "18": "Classification of incidents",
+  "19": "Reporting of major incidents",
+  "24": "Resilience testing requirements",
+  "25": "Testing of ICT tools and systems",
+  "26": "Advanced testing (TLPT)",
+  "28": "ICT third-party risk principles",
+  "30": "Key contractual provisions"
+ },
+ "iso": {
+  "Cl.5.1": "Leadership commitment",
+  "Cl.6.1.2": "Risk assessment process",
+  "Cl.6.1.3": "Risk treatment",
+  "Cl.6.2": "Security objectives",
+  "Cl.8.2": "Performing risk assessments",
+  "Cl.8.3": "Implementing risk treatment",
+  "Cl.9.2": "Internal audit",
+  "Cl.9.3": "Management review",
+  "Cl.10.1": "Continual improvement",
+  "5.1": "Security policies",
+  "5.2": "Security roles",
+  "5.3": "Segregation of duties",
+  "5.5": "Authority contacts",
+  "5.9": "Asset inventory",
+  "5.12": "Classification",
+  "5.13": "Labelling",
+  "5.15": "Access control rules",
+  "5.16": "Identity lifecycle",
+  "5.17": "Authentication secrets",
+  "5.18": "Access rights",
+  "5.19": "Supplier security",
+  "5.20": "Supplier agreements",
+  "5.21": "ICT supply chain",
+  "5.22": "Supplier monitoring",
+  "5.23": "Cloud services",
+  "5.24": "Incident planning",
+  "5.25": "Event triage",
+  "5.26": "Incident response",
+  "5.27": "Incident lessons",
+  "5.29": "Security during disruption",
+  "5.30": "ICT continuity readiness",
+  "5.35": "Independent review",
+  "6.1": "Screening",
+  "6.3": "Awareness and training",
+  "6.5": "Leaver responsibilities",
+  "7.1": "Physical perimeters",
+  "7.2": "Physical entry",
+  "7.10": "Storage media",
+  "7.11": "Utilities",
+  "7.14": "Equipment disposal",
+  "8.1": "Endpoint devices",
+  "8.2": "Privileged access",
+  "8.5": "Secure authentication",
+  "8.6": "Capacity",
+  "8.7": "Malware protection",
+  "8.8": "Vulnerability handling",
+  "8.9": "Configuration baselines",
+  "8.10": "Data deletion",
+  "8.12": "Leakage prevention",
+  "8.13": "Backups",
+  "8.14": "Redundancy",
+  "8.15": "Logging",
+  "8.16": "Monitoring",
+  "8.20": "Network security",
+  "8.21": "Network services",
+  "8.22": "Network segregation",
+  "8.24": "Cryptography",
+  "8.25": "Secure SDLC",
+  "8.28": "Secure coding",
+  "8.29": "Security testing in development",
+  "8.31": "Environment separation",
+  "8.32": "Change management",
+  "8.33": "Test data"
+ },
+ "requests": [
+  {
+   "id": "GOV-01",
+   "domain": "GOV",
+   "request": "ICT risk management framework document, with evidence of approval by the management body and its most recent review.",
+   "note": "Check the framework names strategies, policies, procedures and tools, and that approval sits with the management body, not IT.",
+   "type": "Policy",
+   "owner": "Chief Risk Officer",
+   "timing": "Current version + approval record",
+   "dora": [
+    "5(2)",
+    "6(1)"
+   ],
+   "iso": [
+    "Cl.5.1",
+    "5.1"
+   ]
+  },
+  {
+   "id": "GOV-02",
+   "domain": "GOV",
+   "request": "Management body and risk committee minutes for the audit period where ICT risk, ICT budget or resilience was discussed or approved.",
+   "note": "Look for active oversight: decisions, challenge and follow-up, not just noting reports.",
+   "type": "Record",
+   "owner": "Company Secretary",
+   "timing": "Covering audit period",
+   "dora": [
+    "5(2)"
+   ],
+   "iso": [
+    "Cl.5.1",
+    "Cl.9.3"
+   ]
+  },
+  {
+   "id": "GOV-03",
+   "domain": "GOV",
+   "request": "Digital operational resilience strategy, including the stated ICT risk tolerance and how it links to business strategy.",
+   "note": "Tolerance should be measurable enough to test reported incidents and risks against.",
+   "type": "Policy",
+   "owner": "Chief Risk Officer",
+   "timing": "Current version + approval record",
+   "dora": [
+    "6(8)"
+   ],
+   "iso": [
+    "Cl.6.2"
+   ]
+  },
+  {
+   "id": "GOV-04",
+   "domain": "GOV",
+   "request": "Organisation chart and RACI for ICT risk, showing the ICT risk control function and its reporting line.",
+   "note": "Confirm separation between those who manage ICT, those who control ICT risk, and internal audit.",
+   "type": "Record",
+   "owner": "Chief Risk Officer",
+   "timing": "As at period end",
+   "dora": [
+    "6(4)"
+   ],
+   "iso": [
+    "5.2",
+    "5.3"
+   ]
+  },
+  {
+   "id": "GOV-05",
+   "domain": "GOV",
+   "request": "ICT risk register, the risk assessment methodology, and the current risk treatment plan.",
+   "note": "Trace a sample of high risks to treatment actions and owners; check dates of last assessment.",
+   "type": "Report",
+   "owner": "Chief Risk Officer",
+   "timing": "As at period end",
+   "dora": [
+    "6(1)",
+    "8(2)"
+   ],
+   "iso": [
+    "Cl.6.1.2",
+    "Cl.6.1.3",
+    "Cl.8.2",
+    "Cl.8.3"
+   ]
+  },
+  {
+   "id": "GOV-06",
+   "domain": "GOV",
+   "request": "ICT internal audit plan and reports issued in the period, with the findings follow-up tracker.",
+   "note": "Check the framework itself was audited and that overdue findings are escalated.",
+   "type": "Report",
+   "owner": "Head of Internal Audit",
+   "timing": "Covering audit period",
+   "dora": [
+    "6(6)",
+    "6(7)"
+   ],
+   "iso": [
+    "Cl.9.2",
+    "5.35"
+   ]
+  },
+  {
+   "id": "GOV-07",
+   "domain": "GOV",
+   "request": "Most recent annual review report of the ICT risk management framework and resulting improvement actions.",
+   "note": "Review should follow major incidents and testing results, not only the calendar.",
+   "type": "Report",
+   "owner": "Chief Risk Officer",
+   "timing": "Most recent",
+   "dora": [
+    "6(5)"
+   ],
+   "iso": [
+    "Cl.9.3",
+    "Cl.10.1"
+   ]
+  },
+  {
+   "id": "GOV-08",
+   "domain": "GOV",
+   "request": "Approved information security policy and the index of supporting topic-specific policies with review dates.",
+   "note": "Flag policies past their review date.",
+   "type": "Policy",
+   "owner": "CISO",
+   "timing": "Current versions + approval records",
+   "dora": [
+    "9(4)(a)"
+   ],
+   "iso": [
+    "5.1"
+   ]
+  },
+  {
+   "id": "AST-01",
+   "domain": "AST",
+   "request": "Inventory of ICT assets and information assets (hardware, software, cloud, data) with owner and criticality, exported as at period end.",
+   "note": "Use as the master population for access, patching and malware tests; check completeness against network discovery.",
+   "type": "Population",
+   "owner": "Head of IT Operations",
+   "timing": "As at period end",
+   "dora": [
+    "8(1)",
+    "8(4)",
+    "8(6)"
+   ],
+   "iso": [
+    "5.9"
+   ]
+  },
+  {
+   "id": "AST-02",
+   "domain": "AST",
+   "request": "Mapping of business functions to the ICT assets, processes and third parties that support them, identifying critical or important functions.",
+   "note": "This mapping drives scope for continuity, testing and third-party work; request the method as well as the output.",
+   "type": "Report",
+   "owner": "Chief Risk Officer",
+   "timing": "Current version",
+   "dora": [
+    "8(1)",
+    "8(5)"
+   ],
+   "iso": [
+    "5.9",
+    "5.30"
+   ]
+  },
+  {
+   "id": "AST-03",
+   "domain": "AST",
+   "request": "Information classification scheme and evidence that it is applied to key data stores.",
+   "note": "Pick two systems and check labels or handling rules match the classification.",
+   "type": "Policy",
+   "owner": "CISO",
+   "timing": "Current version",
+   "dora": [
+    "8(1)"
+   ],
+   "iso": [
+    "5.12",
+    "5.13"
+   ]
+  },
+  {
+   "id": "AST-04",
+   "domain": "AST",
+   "request": "List of legacy ICT systems and the most recent specific risk assessment for each.",
+   "note": "DORA expects this at least yearly; check compensating controls for unsupported software.",
+   "type": "Report",
+   "owner": "Head of IT Operations",
+   "timing": "Most recent",
+   "dora": [
+    "8(7)"
+   ],
+   "iso": [
+    "Cl.6.1.2"
+   ]
+  },
+  {
+   "id": "IAM-01",
+   "domain": "IAM",
+   "request": "Access control policy covering least privilege, need-to-know, and approval of access.",
+   "note": "",
+   "type": "Policy",
+   "owner": "CISO",
+   "timing": "Current version",
+   "dora": [
+    "9(4)(c)"
+   ],
+   "iso": [
+    "5.15",
+    "5.18"
+   ]
+  },
+  {
+   "id": "IAM-02",
+   "domain": "IAM",
+   "request": "System-generated lists of joiners, movers and leavers in the period from HR, and current user lists for each in-scope system.",
+   "note": "Reconcile HR leavers to active accounts; sample joiners for approval before access.",
+   "type": "Population",
+   "owner": "HR and IT Service Desk",
+   "timing": "Covering audit period",
+   "dora": [
+    "9(4)(c)"
+   ],
+   "iso": [
+    "5.16",
+    "5.18",
+    "6.5"
+   ]
+  },
+  {
+   "id": "IAM-03",
+   "domain": "IAM",
+   "request": "List of privileged and service accounts for in-scope systems, their approvals, and evidence of monitoring of privileged activity.",
+   "note": "Check shared admin accounts and service accounts with interactive logon.",
+   "type": "Population",
+   "owner": "Head of IT Operations",
+   "timing": "As at period end",
+   "dora": [
+    "9(4)(c)"
+   ],
+   "iso": [
+    "8.2",
+    "8.15"
+   ]
+  },
+  {
+   "id": "IAM-04",
+   "domain": "IAM",
+   "request": "Completed user access reviews for in-scope systems in the period, with reviewer sign-off and resulting removals.",
+   "note": "Confirm reviewers saw a complete, system-generated list and that removals were actioned.",
+   "type": "Record",
+   "owner": "System Owners",
+   "timing": "Covering audit period",
+   "dora": [
+    "9(4)(c)"
+   ],
+   "iso": [
+    "5.18"
+   ]
+  },
+  {
+   "id": "IAM-05",
+   "domain": "IAM",
+   "request": "Authentication configuration for remote access, privileged access and critical applications (password settings, MFA enforcement).",
+   "note": "Request screenshots or configuration exports taken in front of the auditor where possible.",
+   "type": "Configuration",
+   "owner": "Head of IT Operations",
+   "timing": "As at fieldwork date",
+   "dora": [
+    "9(4)(d)"
+   ],
+   "iso": [
+    "5.17",
+    "8.5"
+   ]
+  },
+  {
+   "id": "PRO-01",
+   "domain": "PRO",
+   "request": "Current network diagram showing segmentation and external connections, plus the most recent firewall rule review.",
+   "note": "Check critical systems are segregated and that rule reviews remove stale or overly permissive rules.",
+   "type": "Configuration",
+   "owner": "Network Lead",
+   "timing": "Current + most recent review",
+   "dora": [
+    "9(4)(b)"
+   ],
+   "iso": [
+    "8.20",
+    "8.21",
+    "8.22"
+   ]
+  },
+  {
+   "id": "PRO-02",
+   "domain": "PRO",
+   "request": "Cryptography and key management policy, and evidence of encryption at rest and in transit for critical data stores and interfaces.",
+   "note": "",
+   "type": "Policy",
+   "owner": "CISO",
+   "timing": "Current version + configuration evidence",
+   "dora": [
+    "9(2)"
+   ],
+   "iso": [
+    "8.24"
+   ]
+  },
+  {
+   "id": "PRO-03",
+   "domain": "PRO",
+   "request": "Endpoint protection coverage report reconciled to the asset inventory, with exceptions.",
+   "note": "Compare device counts to AST-01; investigate unprotected or out-of-date agents.",
+   "type": "Report",
+   "owner": "Head of IT Operations",
+   "timing": "As at period end",
+   "dora": [
+    "9(2)",
+    "9(3)"
+   ],
+   "iso": [
+    "8.1",
+    "8.7"
+   ]
+  },
+  {
+   "id": "PRO-04",
+   "domain": "PRO",
+   "request": "Physical and environmental controls for data centres and server rooms, or the hosting provider's assurance report.",
+   "note": "For colocation or cloud, a current independent assurance report may cover this.",
+   "type": "Report",
+   "owner": "Facilities / IT Operations",
+   "timing": "Most recent",
+   "dora": [
+    "9"
+   ],
+   "iso": [
+    "7.1",
+    "7.2",
+    "7.11"
+   ]
+  },
+  {
+   "id": "PRO-05",
+   "domain": "PRO",
+   "request": "Data leakage and removable media controls: policy and configuration (USB restrictions, email and web DLP rules).",
+   "note": "",
+   "type": "Configuration",
+   "owner": "CISO",
+   "timing": "As at fieldwork date",
+   "dora": [
+    "9"
+   ],
+   "iso": [
+    "7.10",
+    "8.12"
+   ]
+  },
+  {
+   "id": "PRO-06",
+   "domain": "PRO",
+   "request": "Records of secure data deletion and media disposal in the period (certificates of destruction, wipe logs).",
+   "note": "",
+   "type": "Record",
+   "owner": "Head of IT Operations",
+   "timing": "Covering audit period",
+   "dora": [
+    "9"
+   ],
+   "iso": [
+    "7.14",
+    "8.10"
+   ]
+  },
+  {
+   "id": "CHG-01",
+   "domain": "CHG",
+   "request": "ICT change management policy and procedure, including emergency changes.",
+   "note": "",
+   "type": "Policy",
+   "owner": "Head of IT Operations",
+   "timing": "Current version",
+   "dora": [
+    "9(4)(e)"
+   ],
+   "iso": [
+    "8.32"
+   ]
+  },
+  {
+   "id": "CHG-02",
+   "domain": "CHG",
+   "request": "System-generated list of all changes to in-scope systems in the period, from the change tool.",
+   "note": "Sample for approval, testing and segregation between developer and deployer; check completeness against system logs.",
+   "type": "Population",
+   "owner": "Change Manager",
+   "timing": "Covering audit period",
+   "dora": [
+    "9(4)(e)"
+   ],
+   "iso": [
+    "8.32",
+    "8.31"
+   ]
+  },
+  {
+   "id": "CHG-03",
+   "domain": "CHG",
+   "request": "List of emergency changes in the period with retrospective approvals.",
+   "note": "High volumes of emergency changes suggest the normal process is being bypassed.",
+   "type": "Population",
+   "owner": "Change Manager",
+   "timing": "Covering audit period",
+   "dora": [
+    "9(4)(e)"
+   ],
+   "iso": [
+    "8.32"
+   ]
+  },
+  {
+   "id": "CHG-04",
+   "domain": "CHG",
+   "request": "Patch management procedure and patch compliance reports for the period, including critical patches and deployment dates.",
+   "note": "Measure time-to-patch against the organisation's own SLA.",
+   "type": "Report",
+   "owner": "Head of IT Operations",
+   "timing": "Covering audit period",
+   "dora": [
+    "9(4)(f)"
+   ],
+   "iso": [
+    "8.8"
+   ]
+  },
+  {
+   "id": "CHG-05",
+   "domain": "CHG",
+   "request": "Internal and external vulnerability scan reports in the period and the remediation tracker with SLA status.",
+   "note": "Check scan scope against AST-01 and ageing of critical findings.",
+   "type": "Report",
+   "owner": "CISO",
+   "timing": "Covering audit period",
+   "dora": [
+    "25(1)"
+   ],
+   "iso": [
+    "8.8"
+   ]
+  },
+  {
+   "id": "CHG-06",
+   "domain": "CHG",
+   "request": "Secure configuration baselines for servers, endpoints and cloud, and the latest compliance scan against them.",
+   "note": "",
+   "type": "Configuration",
+   "owner": "Head of IT Operations",
+   "timing": "Current + most recent scan",
+   "dora": [
+    "9"
+   ],
+   "iso": [
+    "8.9"
+   ]
+  },
+  {
+   "id": "MON-01",
+   "domain": "MON",
+   "request": "Logging standard, list of log sources feeding the SIEM, and retention settings.",
+   "note": "Compare log sources to critical systems from AST-02.",
+   "type": "Configuration",
+   "owner": "Security Operations",
+   "timing": "As at fieldwork date",
+   "dora": [
+    "10(1)"
+   ],
+   "iso": [
+    "8.15"
+   ]
+  },
+  {
+   "id": "MON-02",
+   "domain": "MON",
+   "request": "SIEM detection rules or use cases, the monitoring procedure, and a list of alerts raised in the period with handling outcome.",
+   "note": "Sample alerts from raise to closure; check thresholds for escalation to incident.",
+   "type": "Population",
+   "owner": "Security Operations",
+   "timing": "Covering audit period",
+   "dora": [
+    "10(1)",
+    "10(2)"
+   ],
+   "iso": [
+    "8.16"
+   ]
+  },
+  {
+   "id": "MON-03",
+   "domain": "MON",
+   "request": "Capacity and performance monitoring reports for critical systems.",
+   "note": "",
+   "type": "Report",
+   "owner": "Head of IT Operations",
+   "timing": "Covering audit period",
+   "dora": [
+    "7"
+   ],
+   "iso": [
+    "8.6"
+   ]
+  },
+  {
+   "id": "INC-01",
+   "domain": "INC",
+   "request": "ICT-related incident management policy and procedure, including classification criteria and escalation paths.",
+   "note": "Check criteria match DORA classification and that roles are named.",
+   "type": "Policy",
+   "owner": "CISO",
+   "timing": "Current version",
+   "dora": [
+    "17(1)",
+    "17(3)",
+    "18"
+   ],
+   "iso": [
+    "5.24",
+    "5.25"
+   ]
+  },
+  {
+   "id": "INC-02",
+   "domain": "INC",
+   "request": "Register of all ICT-related incidents and significant cyber threats in the period, with classification outcome.",
+   "note": "Sample incidents to test classification and timeliness; look for incidents logged as 'problems' to avoid classification.",
+   "type": "Population",
+   "owner": "Security Operations",
+   "timing": "Covering audit period",
+   "dora": [
+    "17(2)",
+    "18(1)"
+   ],
+   "iso": [
+    "5.25",
+    "5.26"
+   ]
+  },
+  {
+   "id": "INC-03",
+   "domain": "INC",
+   "request": "Major incident notifications sent to the competent authority (initial, intermediate, final), with timestamps.",
+   "note": "Compare submission times to classification time and the required deadlines.",
+   "type": "Record",
+   "owner": "Compliance",
+   "timing": "Covering audit period",
+   "dora": [
+    "19(1)",
+    "19(4)"
+   ],
+   "iso": [
+    "5.5",
+    "5.26"
+   ]
+  },
+  {
+   "id": "INC-04",
+   "domain": "INC",
+   "request": "Post-incident reviews and root cause analyses for significant incidents, with lessons learned actions.",
+   "note": "",
+   "type": "Report",
+   "owner": "CISO",
+   "timing": "Covering audit period",
+   "dora": [
+    "13(2)"
+   ],
+   "iso": [
+    "5.27"
+   ]
+  },
+  {
+   "id": "INC-05",
+   "domain": "INC",
+   "request": "Crisis communication plans for clients, counterparties and the public.",
+   "note": "",
+   "type": "Policy",
+   "owner": "Communications / Compliance",
+   "timing": "Current version",
+   "dora": [
+    "14"
+   ],
+   "iso": [
+    "5.24"
+   ]
+  },
+  {
+   "id": "BCM-01",
+   "domain": "BCM",
+   "request": "ICT business continuity policy and the business impact analysis.",
+   "note": "Check the BIA covers critical or important functions from AST-02 and sets recovery targets.",
+   "type": "Policy",
+   "owner": "BCM Manager",
+   "timing": "Current version + approval",
+   "dora": [
+    "11(1)",
+    "11(5)"
+   ],
+   "iso": [
+    "5.29",
+    "5.30"
+   ]
+  },
+  {
+   "id": "BCM-02",
+   "domain": "BCM",
+   "request": "ICT response and recovery plans for critical functions, with recovery time and recovery point objectives.",
+   "note": "",
+   "type": "Policy",
+   "owner": "BCM Manager",
+   "timing": "Current versions",
+   "dora": [
+    "11(1)",
+    "11(3)"
+   ],
+   "iso": [
+    "5.30",
+    "8.14"
+   ]
+  },
+  {
+   "id": "BCM-03",
+   "domain": "BCM",
+   "request": "Results of continuity and disaster recovery tests in the period, including issues found and remediation.",
+   "note": "Check tests include switchover and that RTO/RPO were actually met.",
+   "type": "Report",
+   "owner": "BCM Manager",
+   "timing": "Covering audit period",
+   "dora": [
+    "11(6)"
+   ],
+   "iso": [
+    "5.30"
+   ]
+  },
+  {
+   "id": "BCM-04",
+   "domain": "BCM",
+   "request": "Backup policy, backup job success reports for the period, and evidence of restoration tests.",
+   "note": "A backup is only evidence once it has been restored.",
+   "type": "Report",
+   "owner": "Head of IT Operations",
+   "timing": "Covering audit period",
+   "dora": [
+    "12(1)",
+    "12(2)"
+   ],
+   "iso": [
+    "8.13"
+   ]
+  },
+  {
+   "id": "BCM-05",
+   "domain": "BCM",
+   "request": "Evidence of the crisis management function: terms of reference, membership and records of activation or exercises.",
+   "note": "",
+   "type": "Record",
+   "owner": "BCM Manager",
+   "timing": "Covering audit period",
+   "dora": [
+    "11(7)"
+   ],
+   "iso": [
+    "5.29"
+   ]
+  },
+  {
+   "id": "TST-01",
+   "domain": "TST",
+   "request": "Digital operational resilience testing programme and the test plan for the period.",
+   "note": "Check the programme is risk-based and covers critical systems at least yearly.",
+   "type": "Policy",
+   "owner": "CISO",
+   "timing": "Current version + plan",
+   "dora": [
+    "24(1)",
+    "24(6)"
+   ],
+   "iso": [
+    "8.8"
+   ]
+  },
+  {
+   "id": "TST-02",
+   "domain": "TST",
+   "request": "Penetration test and scenario-based test reports issued in the period, with the remediation tracker.",
+   "note": "",
+   "type": "Report",
+   "owner": "CISO",
+   "timing": "Covering audit period",
+   "dora": [
+    "25(1)"
+   ],
+   "iso": [
+    "8.8"
+   ]
+  },
+  {
+   "id": "TST-03",
+   "domain": "TST",
+   "request": "Evidence of tester independence and qualification for tests performed in the period.",
+   "note": "",
+   "type": "Record",
+   "owner": "CISO",
+   "timing": "Covering audit period",
+   "dora": [
+    "24(4)"
+   ],
+   "iso": [
+    "5.35"
+   ]
+  },
+  {
+   "id": "TST-04",
+   "domain": "TST",
+   "request": "Where in scope for threat-led penetration testing: authority correspondence, scope, and summary of results.",
+   "note": "Only applies to entities identified by the competent authority.",
+   "type": "Record",
+   "owner": "CISO",
+   "timing": "Most recent",
+   "dora": [
+    "26"
+   ],
+   "iso": []
+  },
+  {
+   "id": "TPR-01",
+   "domain": "TPR",
+   "request": "Register of information covering all contractual arrangements for ICT services with third-party providers.",
+   "note": "Use as the population for TPR tests; check fields and completeness against accounts payable.",
+   "type": "Population",
+   "owner": "Vendor Management",
+   "timing": "As at period end",
+   "dora": [
+    "28(3)"
+   ],
+   "iso": [
+    "5.19",
+    "5.21"
+   ]
+  },
+  {
+   "id": "TPR-02",
+   "domain": "TPR",
+   "request": "ICT third-party risk strategy and policy, including the policy on ICT services supporting critical or important functions.",
+   "note": "",
+   "type": "Policy",
+   "owner": "Vendor Management",
+   "timing": "Current version + approval",
+   "dora": [
+    "28(2)"
+   ],
+   "iso": [
+    "5.19"
+   ]
+  },
+  {
+   "id": "TPR-03",
+   "domain": "TPR",
+   "request": "Pre-contract due diligence and risk assessments for ICT providers onboarded in the period.",
+   "note": "Sample new providers; check concentration risk was considered.",
+   "type": "Sample",
+   "owner": "Vendor Management",
+   "timing": "Covering audit period",
+   "dora": [
+    "28(4)",
+    "28(5)"
+   ],
+   "iso": [
+    "5.19",
+    "5.21"
+   ]
+  },
+  {
+   "id": "TPR-04",
+   "domain": "TPR",
+   "request": "Signed contracts for a sample of ICT providers supporting critical or important functions.",
+   "note": "Test against DORA key contractual provisions: service levels, locations, audit rights, exit and termination.",
+   "type": "Sample",
+   "owner": "Vendor Management",
+   "timing": "Current versions",
+   "dora": [
+    "30(2)",
+    "30(3)"
+   ],
+   "iso": [
+    "5.20"
+   ]
+  },
+  {
+   "id": "TPR-05",
+   "domain": "TPR",
+   "request": "Exit strategies and exit plans for providers supporting critical or important functions.",
+   "note": "Check plans are tested or at least walked through.",
+   "type": "Policy",
+   "owner": "Vendor Management",
+   "timing": "Current versions",
+   "dora": [
+    "28(8)"
+   ],
+   "iso": [
+    "5.19",
+    "5.23"
+   ]
+  },
+  {
+   "id": "TPR-06",
+   "domain": "TPR",
+   "request": "Ongoing monitoring evidence for key ICT providers: SLA reports, assurance reports or certifications, and review records.",
+   "note": "Check assurance reports cover the right period and that bridging letters were obtained.",
+   "type": "Report",
+   "owner": "Vendor Management",
+   "timing": "Covering audit period",
+   "dora": [
+    "28"
+   ],
+   "iso": [
+    "5.22"
+   ]
+  },
+  {
+   "id": "PPL-01",
+   "domain": "PPL",
+   "request": "ICT security awareness programme and completion records for all staff in the period.",
+   "note": "",
+   "type": "Report",
+   "owner": "HR / CISO",
+   "timing": "Covering audit period",
+   "dora": [
+    "13(6)"
+   ],
+   "iso": [
+    "6.3"
+   ]
+  },
+  {
+   "id": "PPL-02",
+   "domain": "PPL",
+   "request": "Records of ICT risk training completed by members of the management body.",
+   "note": "DORA makes this a personal obligation for the management body.",
+   "type": "Record",
+   "owner": "Company Secretary",
+   "timing": "Covering audit period",
+   "dora": [
+    "5(4)"
+   ],
+   "iso": [
+    "6.3"
+   ]
+  },
+  {
+   "id": "PPL-03",
+   "domain": "PPL",
+   "request": "Background screening evidence for a sample of new joiners in sensitive roles.",
+   "note": "Not specified in DORA itself; included for ISO 27001 coverage.",
+   "type": "Sample",
+   "owner": "HR",
+   "timing": "Covering audit period",
+   "dora": [],
+   "iso": [
+    "6.1"
+   ]
+  },
+  {
+   "id": "DEV-01",
+   "domain": "DEV",
+   "request": "Secure development policy and evidence of security testing before release for a sample of releases (code review, SAST/DAST results).",
+   "note": "",
+   "type": "Sample",
+   "owner": "Head of Engineering",
+   "timing": "Covering audit period",
+   "dora": [
+    "25(1)"
+   ],
+   "iso": [
+    "8.25",
+    "8.28",
+    "8.29"
+   ]
+  },
+  {
+   "id": "DEV-02",
+   "domain": "DEV",
+   "request": "Evidence that development, test and production environments are separated and how production data is handled in test.",
+   "note": "",
+   "type": "Configuration",
+   "owner": "Head of Engineering",
+   "timing": "As at fieldwork date",
+   "dora": [
+    "9"
+   ],
+   "iso": [
+    "8.31",
+    "8.33"
+   ]
+  }
+ ]
+}
