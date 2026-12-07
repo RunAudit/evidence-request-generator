@@ -1,10 +1,10 @@
 # Evidence Request Generator: DORA and ISO 27001
 
-A free tool for IT auditors. Pick DORA, ISO/IEC 27001:2022 or both, choose the scope areas, set the audit period, and get a deduplicated evidence request list. Each line is mapped to the DORA articles and ISO 27001 controls it covers, ready to paste into your request tracker or PBC list.
+A free tool for IS auditors. Pick DORA, ISO/IEC 27001:2022 or both, choose the scope areas, set the audit period, and get a deduplicated evidence request list. Each line is mapped to the DORA articles and ISO 27001 controls it covers, ready to paste into your request tracker or PBC list.
 
 **Use it online:** https://runaudit.github.io/evidence-request-generator/
 
-Built by [Run Audit](https://runaudit.ai/), an AI-native IT audit platform. This tool covers what to ask for; Run Audit handles what comes back.
+Built by [Run Audit](https://runaudit.ai/), an AI-assisted IS audit platform. This tool covers what to ask for; Run Audit handles what comes back.
 
 ## What you get
 
